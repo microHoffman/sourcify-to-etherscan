@@ -1,0 +1,39 @@
+{
+  "name": "sourcify-to-etherscan",
+  "description": "CLI for importing Sourcify verified contracts to Etherscan",
+  "version": "2.0.0",
+  "author": "microhoffman",
+  "bin": {
+    "sourcify-to-etherscan": "./bin/run"
+  },
+  "bugs": "https://github.com/microhoffman/sourcify-to-etherscan/issues",
+  "dependencies": {
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "/bin",
+    "/lib"
+  ],
+  "homepage": "https://github.com/microhoffman/sourcify-to-etherscan",
+  "keywords": [
+    "sourcify",
+    "etherscan",
+    "verify",
+    "solidity"
+  ],
+  "license": "MIT",
+  "main": "lib/index.js",
+  "repository": "microhoffman/sourcify-to-etherscan",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "rm -rf lib && tsc"
+  },
+  "types": "lib/index.d.ts"
+}
